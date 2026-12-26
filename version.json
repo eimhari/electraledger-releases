@@ -1,1 +1,1 @@
-{"version":"1.0.3","url":"https://github.com/eimhari/electraledger-releases/releases/download/v1.0.3/ElectraLedger-Setup.exe","notes":"Update: invoice discount, adjustable description column in the template, startup update notice, safer close during update."}
+{"version":"1.0.4","url":"https://github.com/eimhari/electraledger-releases/releases/download/v1.0.4/ElectraLedger-Setup.exe","notes":"Live updates: the app now gets new versions from the licence server."}
